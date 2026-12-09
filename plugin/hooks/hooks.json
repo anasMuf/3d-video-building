@@ -1,0 +1,16 @@
+{
+  "description": "Validate that a generated brief has no unfilled template placeholders.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/validate_brief.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

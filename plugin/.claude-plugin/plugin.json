@@ -1,0 +1,12 @@
+{
+  "name": "3d-build-video",
+  "version": "0.1.0",
+  "description": "Plan staged 3D build-progression videos: a parameterised director brief skill, a /build-video slash command, a brief-validator hook, and a video-tools MCP server.",
+  "author": {
+    "name": "anasMuf",
+    "email": "anas.muhammadakbar@gmail.com"
+  },
+  "repository": "https://github.com/anasMuf/3d-video-building",
+  "license": "MIT",
+  "keywords": ["video", "3d", "construction", "brief", "skill", "mcp"]
+}
